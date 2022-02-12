@@ -15,7 +15,7 @@ To start using SPMTool, you must:
 
 1. Create a new DWG file, or open a saved file.
 
-2. Execute the command *NETLOAD*, go to the SPMTool folder created in [installation](https://github.com/andrefmello91/SPMTool/wiki/Installation) and choose the file *SPMTool.dll*.
+2. Execute the command *NETLOAD*, go to the SPMTool folder created in [installation](https://github.com/andrefmello91/SPMTool/wiki/Usage#Installation) and choose the file *SPMTool.dll*.
 
 Thus, the *SPMTool tab* will be loaded into AutoCAD. All the commands are shown below.
 
