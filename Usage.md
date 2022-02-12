@@ -6,6 +6,8 @@ To start using SPMTool, you must:
 
 2. Execute the command *NETLOAD*, go to the SPMTool folder created in [installation](https://github.com/andrefmello91/SPMTool/wiki/Installation) and choose the file *SPMTool.dll*.
 
+Every time that you start AutoCAD, you need to do those steps to use SPMTool.
+
 Thus, the *SPMTool tab* will be loaded into AutoCAD. All the commands are shown below.
 
 ## Commands
@@ -66,7 +68,21 @@ After finishing the drawing, the model will look like this:
   <img src="https://user-images.githubusercontent.com/51205289/153688534-4eed27f6-0aea-408c-a63b-ca2dddbfefab.png" width="500" />
 </p>
 
-* **Element data**: print the data of an element (node, stringer, panel, support or force).
+* **Element data**: print the data of an element (node, stringer, panel, support or force). You can hover the pointer in an element to show this information in a tooltip as well.
+
+For example, node 3:
+
+`Node 3`
+
+`Position: (1000.00 mm, 0.00 mm)`
+
+`DoFIndex: 4 - 5`
+
+`Displacements:`
+
+`ux = 0.1 mm`
+
+`uy = -0.35 mm`
 
 * **Update elements**: updates the numbering of all the elements in the drawing and prints the number of nodes, stringers and panels. There is no need to execute this command unless you want to check the number of elements. Their number is updated automatically.
 
@@ -167,6 +183,3 @@ Similar to the *view commands*. Toggle visualization of the results (after runni
 </p>
 
 * **Info**: shows SPMTool information.
-
-## Tips
-
