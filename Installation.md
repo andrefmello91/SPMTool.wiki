@@ -1,5 +1,3 @@
-## Installation
-
 SPMTool does not provide an installer.
 
 The following steps are needed to get it running:
