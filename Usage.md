@@ -14,7 +14,7 @@ Thus, the *SPMTool tab* will be loaded into AutoCAD. All the commands are shown 
   <img src="https://user-images.githubusercontent.com/51205289/153724513-6d56810d-7815-41ec-9711-ebd26f353cbe.png" />
 </p>
 
-All the commands are separated by the blocks
+All the commands are separated by the blocks: [**Model**](#model-block)
 
 ### Model Block
 
