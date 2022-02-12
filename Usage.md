@@ -1,21 +1,10 @@
-## Installation
-
-SPMTool does not provide an installer.
-
-The following steps are needed to get it running:
-
-1. Install [.NET Framework 4.8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48), if it's not already installed.
-2. Install [Autodesk AutoCAD](https://autodesk.com/autocad), versions 2020, 2021 or 2022. The plugin works in educational versions.
-3. Download the [latest release](https://github.com/andrefmello91/SPMTool/releases).
-4. Unzip *SPMTool* folder anywhere in your computer.
-
 ## Loading into AutoCAD
 
 To start using SPMTool, you must:
 
 1. Create a new DWG file, or open a saved file.
 
-2. Execute the command *NETLOAD*, go to the SPMTool folder created in [installation](https://github.com/andrefmello91/SPMTool/wiki/Usage#Installation) and choose the file *SPMTool.dll*.
+2. Execute the command *NETLOAD*, go to the SPMTool folder created in [installation](https://github.com/andrefmello91/SPMTool/wiki/Installation) and choose the file *SPMTool.dll*.
 
 Thus, the *SPMTool tab* will be loaded into AutoCAD. All the commands are shown below.
 
