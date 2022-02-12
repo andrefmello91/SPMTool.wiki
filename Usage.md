@@ -11,8 +11,12 @@ Thus, the *SPMTool tab* will be loaded into AutoCAD. All the commands are shown 
 ## Commands
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/51205289/153686643-385728fb-dc3a-4c55-b349-4650cd9c3a09.png" />
+  <img src="https://user-images.githubusercontent.com/51205289/153724513-6d56810d-7815-41ec-9711-ebd26f353cbe.png" />
 </p>
+
+All the commands are separated by the blocks
+
+### Model Block
 
 * **Add Stringer**: create a stringer connecting two points, the same way of creating a line. After adding, the external (red) and internal (blue) nodes are automatically inserted.
 
@@ -46,19 +50,23 @@ After finishing the drawing, the model will look like this:
 
 * **Update elements**: updates the numbering of all the elements in the drawing and prints the number of nodes, stringers and panels. There is no need to execute this command unless you want to check the number of elements. Their number is updated automatically.
 
+### Concrete Block
+
 * **Parameters**: set concrete parameters and constitutive model. The auxiliary parameters can be calculated automatically according to a chosen model or customized.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/51205289/153688036-ef9fbc41-dddb-4052-a1ef-45a286956352.png" />
 </p>
 
-* **Analysis commands**: after finishing the model and setting the geometries and reinforcements of each element, you can execute:
+### Analysis Block
 
-    * **Linear analysis**: only the geometries of each element are needed here. It runs an elastic analysis. Useful for the reinforcement design. The results will be plotted in the model, such as the stringer forces, panel shear and principal stresses and the displaced model.
+After finishing the model and setting the geometries and reinforcements of each element, you can execute:
 
-    * **Nonlinear analysis**: execute a nonlinear analysis. You will need to select a node to monitor displacements and other elements (optional) for generating data. The applied forces are divided in steps. The analysis stops if the full applied load is reached or if the convergence is not reached in a load step. This will plot the stringer forces, panel shear and principal stresses, the displaced model and the crack openings. A window will open to follow the load-displacement curve, where you can see in the graph when an element cracks, yields or crushes; by clicking on *Export* button, the data of the monitored elements will be saved in *csv* files in the same location of the working file.
+* **Linear analysis**: only the geometries of each element are needed here. It runs an elastic analysis. Useful for the reinforcement design. The results will be plotted in the model, such as the stringer forces, panel shear and principal stresses and the displaced model.
+
+* **Nonlinear analysis**: execute a nonlinear analysis. You will need to select a node to monitor displacements and other elements (optional) for generating data. The applied forces are divided in steps. The analysis stops if the full applied load is reached or if the convergence is not reached in a load step. This will plot the stringer forces, panel shear and principal stresses, the displaced model and the crack openings. A window will open to follow the load-displacement curve, where you can see in the graph when an element cracks, yields or crushes; by clicking on *Export* button, the data of the monitored elements will be saved in *csv* files in the same location of the working file.
     
-    * **Simulation**: execute a nonlinear analysis until the failure of the model. The analysis will stop only when the convergence is not reached in a load step.
+* **Simulation**: execute a nonlinear analysis until the failure of the model. The analysis will stop only when the convergence is not reached in a load step.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/51205289/153688851-2a9cfbb4-0107-4585-a1a5-14903f110e69.png" />
@@ -92,4 +100,13 @@ After finishing the drawing, the model will look like this:
 <p align="center">
   <b>Load factor x displacement plot</b>
 </p>
+
+### View Block
+
+Toggle view for nodes, stringers, panels, forces and supports.
+
+### Results Block
+
+Similar to the *view commands*. Toggle visualization of the results (after running an analysis).
+
 
