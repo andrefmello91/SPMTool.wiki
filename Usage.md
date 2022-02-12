@@ -1,4 +1,4 @@
-# Usage
+## Loading into AutoCAD
 
 To start using SPMTool, you must:
 
