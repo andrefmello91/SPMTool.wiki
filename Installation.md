@@ -8,7 +8,7 @@ The following steps are needed to get it running:
 2. Install [Autodesk AutoCAD](https://autodesk.com/autocad), versions 2020, 2021 or 2022. The plugin works in educational versions.
 3. Download the [latest release](https://github.com/andrefmello91/SPMTool/releases).
 4. Unzip *SPMTool* folder anywhere in your computer.
-5. Now you are ready to proceed [loading into AutoCAD](https://github.com/andrefmello91/SPMTool/wiki/Usade#Loading_into_AutoCAD).
+5. Now you are ready to proceed [loading into AutoCAD](https://github.com/andrefmello91/SPMTool/wiki/Usage#Loading_into_AutoCAD).
 
 ## Updating
 
